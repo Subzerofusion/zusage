@@ -25,7 +25,7 @@ const PLAN_ALLOWANCES = {
  */
 const ERROR_MESSAGES = {
   401: 'Token is invalid or expired — grab a fresh one from https://z.ai/manage-apikey/apikey-list (Coding Plan tab)',
-  1001: 'No authentication token was received — set the ANTHROPIC_AUTH_TOKEN environment variable',
+  1001: 'No authentication token was received — set the ZAI_API_KEY (or ANTHROPIC_AUTH_TOKEN) environment variable',
   1302: 'Rate limited by Z.ai — wait a moment and try again',
   1303: 'Concurrency limit reached on your account — retry shortly',
 };
@@ -315,9 +315,9 @@ function displayUsage(summary) {
 async function main() {
   const { json } = parseArgs(process.argv);
 
-  const token = process.env.ANTHROPIC_AUTH_TOKEN;
+  const token = process.env.ZAI_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN;
   if (!token) {
-    console.error('❌ Error: ANTHROPIC_AUTH_TOKEN environment variable is not set');
+    console.error('❌ Error: ZAI_API_KEY (or ANTHROPIC_AUTH_TOKEN) environment variable is not set');
     process.exit(1);
   }
 

@@ -38,10 +38,10 @@ npm install -g github:Subzerofusion/zusage
 
 ## Usage
 
-Set your `ANTHROPIC_AUTH_TOKEN` environment variable to a coding-plan key. Get it from [https://z.ai/manage-apikey/apikey-list](https://z.ai/manage-apikey/apikey-list) under the **Coding Plan** tab — standard pay-as-you-go API keys don't carry plan quota and won't work here.
+Set your `ZAI_API_KEY` environment variable to a coding-plan key (the legacy `ANTHROPIC_AUTH_TOKEN` name also works). Get it from [https://z.ai/manage-apikey/apikey-list](https://z.ai/manage-apikey/apikey-list) under the **Coding Plan** tab — standard pay-as-you-go API keys don't carry plan quota and won't work here.
 
 ```bash
-export ANTHROPIC_AUTH_TOKEN="your_token_here"
+export ZAI_API_KEY="your_token_here"
 
 # Via npx
 npx github:Subzerofusion/zusage

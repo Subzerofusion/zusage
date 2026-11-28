@@ -24,7 +24,7 @@ npm test
 
 ## Environment Variables
 
-- `ANTHROPIC_AUTH_TOKEN` (required): Bearer token for Z.ai API authentication
+- `ZAI_API_KEY` (required, falls back to `ANTHROPIC_AUTH_TOKEN`): Bearer token for Z.ai API authentication
 
 ## Publishing
 
